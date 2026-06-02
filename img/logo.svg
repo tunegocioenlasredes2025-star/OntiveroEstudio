@@ -1,0 +1,11 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="400" height="300" viewBox="0 0 400 300">
+<rect width="400" height="300" fill="none"/>
+<g fill="none" stroke="#2c454c" stroke-width="10" stroke-linejoin="round">
+<path d="M70 230 L160 110 L200 160 L250 95 L330 230 Z"/>
+</g>
+<path d="M200 160 L200 70 M180 92 L200 64 L220 92" stroke="#2c454c" stroke-width="10" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<g fill="#878d69"><rect x="250" y="150" width="14" height="55"/><rect x="272" y="130" width="14" height="75"/><rect x="294" y="115" width="14" height="90"/></g>
+<path d="M150 175 Q190 150 250 110" stroke="#878d69" stroke-width="8" fill="none" stroke-linecap="round"/>
+<text x="200" y="265" font-family="Poppins,Arial,sans-serif" font-size="40" font-weight="700" fill="#2c454c" text-anchor="middle" letter-spacing="2">ONTIVERO</text>
+<text x="200" y="292" font-family="Poppins,Arial,sans-serif" font-size="20" font-weight="600" fill="#878d69" text-anchor="middle" letter-spacing="6">CONTADOR</text>
+</svg>

@@ -1,0 +1,11 @@
+# Presentación y artefactos (no forman parte del sitio)
+*.pptx
+build_deck.py
+img/logo_white.png
+_qa/
+__pycache__/
+*.pyc
+
+# Sistema
+.DS_Store
+Thumbs.db
